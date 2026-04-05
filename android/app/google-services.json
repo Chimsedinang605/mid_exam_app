@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "576507924112",
+    "project_id": "mid-exam-app",
+    "storage_bucket": "mid-exam-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576507924112:android:17c9c3b38b24e13c7d1215",
+        "android_client_info": {
+          "package_name": "com.example.mid_exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzRTte2HTSbt0LU_d4vgjNYcMPY8MHQ5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576507924112:android:d10a408d8685f7357d1215",
+        "android_client_info": {
+          "package_name": "com.example.mid_exam_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzRTte2HTSbt0LU_d4vgjNYcMPY8MHQ5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
